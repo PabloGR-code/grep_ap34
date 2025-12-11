@@ -1,1 +1,2 @@
 grep -o -w "quijote" el_quijote.txt | wc -l
+grep -v "quijote" el_quijote.txt | wc -l
