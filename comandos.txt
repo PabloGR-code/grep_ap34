@@ -1,4 +1,5 @@
 grep -o -w "quijote" el_quijote.txt | wc -l
 grep -v "quijote" el_quijote.txt | wc -l
 grep -R -l -w "quijote"
-sed 's/Panza/barriga/g' el_quijote.txt
+sed 's/panza/barriga/g' el_quijote.txt
+sed 's/panza/barriga/gI' el_quijote.txt
